@@ -1,0 +1,13 @@
+#entrada
+username = input ("digite seu nome")
+senha = input ("digite sua senha")
+dominio = input ("input digite seu domínio")
+
+email = username + "@" + dominio
+
+#saida
+print("\n--- dados informados ---")
+print ("username:", username)
+print ("senha:", senha)
+print ("dominío:", dominio)
+print ("email:", email)
